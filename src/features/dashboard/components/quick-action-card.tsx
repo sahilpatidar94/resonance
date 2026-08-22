@@ -35,7 +35,7 @@ export function QuickActionCard({
         </div>
         <Button variant={"outline"} size={"xs"} className="w-fit" asChild>
           <Link href={href}>
-            Try Right now
+            Try now
             <ArrowRight className="size-3" />
           </Link>
         </Button>
